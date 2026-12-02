@@ -22,7 +22,7 @@ function Hero() {
 
                     <Link to="/projects">
 
-                        <button className='px-6 y-3 border border-gray-300 text-gray-700'>View Projects</button>
+                        <button className='px-6 py-3 border border-gray-300 text-gray-700'>View Projects</button>
 
                     </Link>
 
